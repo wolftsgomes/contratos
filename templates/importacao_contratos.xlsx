@@ -1,0 +1,8 @@
+<?php
+// Este arquivo pode ser gerado dinamicamente ou você pode criar manualmente
+// Aqui está o código para criar o template dinamicamente
+
+// No arquivo public/template-excel.php
+require_once '../src/controllers/ContratosController.php';
+$controller = new ContratosController();
+$controller->gerarTemplateExcel();

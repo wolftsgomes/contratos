@@ -1,0 +1,8 @@
+# .htaccess na pasta assets/uploads/
+Deny from all
+
+# Permitir apenas acesso a arquivos específicos se necessário
+<FilesMatch "\.(pdf|jpg|jpeg|png|gif|xlsx|xls)$">
+    Order Allow,Deny
+    Allow from all
+</FilesMatch>
